@@ -1,0 +1,36 @@
+# -------------------------
+# Flutter & Dart Essentials
+# -------------------------
+/build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+
+# -------------------------
+# VS Code & Editor Config
+# -------------------------
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# -------------------------
+# Mac System Files (Junk)
+# -------------------------
+.DS_Store
+
+# -------------------------
+# Secrets (Crucial for Security)
+# -------------------------
+# Based on your open tab 'secrets.dart', do NOT upload this!
+lib/secrets.dart
+lib/env.dart
+.env
+
+# -------------------------
+# Generated Files
+# -------------------------
+pubspec.lock
